@@ -222,3 +222,12 @@ module "emboll_geneva_tfstate" {
   versioning      = "Enabled"
   environment     = var.environment
 }
+
+module "ambergrid_tfstate" {
+  source          = "../modules/s3_bucket"
+  team            = var.team
+  bucket-use-case = "ambergrid-tfstate"
+  service         = "s3"
+  versioning      = "Enabled"
+  environment     = var.environment
+}
