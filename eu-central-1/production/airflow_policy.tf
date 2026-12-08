@@ -51,6 +51,12 @@ resource "aws_iam_policy" "airflow_policy" {
           "arn:aws:ssm:eu-central-1:049417293525:parameter/production/forge/bbss/api-key",
           "arn:aws:ssm:eu-central-1:049417293525:parameter/supabase/database/credentials",
           "arn:aws:ssm:eu-central-1:049417293525:parameter/production/rds/credentials",
+          "arn:aws:ssm:eu-central-1:049417293525:parameter/forge/rheinsafe/prod/snowflake/account",
+          "arn:aws:ssm:eu-central-1:049417293525:parameter/forge/rheinsafe/prod/snowflake/username",
+          "arn:aws:ssm:eu-central-1:049417293525:parameter/forge/rheinsafe/prod/snowflake/password",
+          "arn:aws:ssm:eu-central-1:049417293525:parameter/forge/rheinsafe/prod/postgres/username",
+          "arn:aws:ssm:eu-central-1:049417293525:parameter/forge/rheinsafe/prod/postgres/password",
+          "arn:aws:ssm:eu-central-1:049417293525:parameter/forge/rheinsafe/prod/google/api-key",
 
         ]
       },
